@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BeachDay | Live Water Temperatures</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>BeachDay</h1>
+        <p>
+          Find beaches near you, check their live water temperatures, and get a
+          quick recommendation on whether it feels warm enough for a swim.
+        </p>
+      </header>
+
+      <section class="controls">
+        <button id="locateBtn">Find beaches near me</button>
+        <p id="status" aria-live="polite">Tap the button to begin.</p>
+      </section>
+
+      <section>
+        <h2>Nearby beaches</h2>
+        <div id="results" class="results" role="list"></div>
+      </section>
+    </main>
+
+    <template id="beach-card-template">
+      <article class="beach-card" role="listitem">
+        <div class="beach-card__heading">
+          <h3 class="beach-name"></h3>
+          <p class="beach-distance"></p>
+        </div>
+        <p class="beach-temp"></p>
+        <p class="beach-recommendation"></p>
+      </article>
+    </template>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
