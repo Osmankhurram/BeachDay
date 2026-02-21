@@ -1,0 +1,100 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f9ff;
+  --card: #ffffff;
+  --text: #0b2239;
+  --muted: #4f667c;
+  --accent: #0077b6;
+  --accent-hover: #005f91;
+  --border: #d8e4f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #e6f3ff);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  width: min(960px, 92vw);
+  margin: 2rem auto;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+p {
+  color: var(--muted);
+}
+
+.controls {
+  margin: 1.5rem 0;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.beach-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 20px rgba(5, 39, 71, 0.06);
+}
+
+.beach-card__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.beach-name,
+.beach-temp {
+  margin: 0;
+}
+
+.beach-distance,
+.beach-recommendation {
+  margin: 0.5rem 0 0;
+}
+
+.recommend-cold {
+  color: #125ea6;
+}
+
+.recommend-cool {
+  color: #005f91;
+}
+
+.recommend-warm {
+  color: #0a7f4f;
+}
+
+.recommend-hot {
+  color: #8a4800;
+}
